@@ -1,9 +1,8 @@
 {
     "participant_id": {
-        "Description": "Unique participant identifier",
-		"Units": "n/a"
+        "Description": "Unique participant identifier"
     },
-     "sex": {
+    "sex": {
         "Description": "Sex of the participant",
         "Levels": {
             "f": "female",
@@ -16,6 +15,6 @@
     },
     "date": {
         "Description": "Date the participant was tested on",
-        "Units": "YYYY-MM-DD"
-    } 
+        "Format": "date"
+    }
 }
